@@ -1,0 +1,536 @@
+<?xml version="1.0"?>
+
+
+<!DOCTYPE rdf:RDF [
+    <!ENTITY owl "http://www.w3.org/2002/07/owl#" >
+    <!ENTITY xsd "http://www.w3.org/2001/XMLSchema#" >
+    <!ENTITY rdfs "http://www.w3.org/2000/01/rdf-schema#" >
+    <!ENTITY Questiongeneration "localhost:8080/Questiongeneration.owl/#" >
+    <!ENTITY rdf "http://www.w3.org/1999/02/22-rdf-syntax-ns#" >
+]>
+
+
+<rdf:RDF xmlns="localhost:8080/Questiongeneration.owl/"
+     xml:base="localhost:8080/Questiongeneration.owl/"
+     xmlns:Questiongeneration="localhost:8080/Questiongeneration.owl/#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+    <owl:Ontology rdf:about="localhost:8080/Questiongeneration.owl/"/>
+
+
+
+    <!--
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/#Anroid_Question -->
+
+    <owl:ObjectProperty rdf:about="&Questiongeneration;Anroid_Question">
+        <rdfs:range rdf:resource="&Questiongeneration;Exam_Question"/>
+        <rdfs:domain rdf:resource="&Questiongeneration;Mobile_Development"/>
+    </owl:ObjectProperty>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/#DBMS_Question -->
+
+    <owl:ObjectProperty rdf:about="&Questiongeneration;DBMS_Question">
+        <rdfs:domain rdf:resource="&Questiongeneration;Data_Analysis"/>
+        <rdfs:range rdf:resource="&Questiongeneration;Exam_Question"/>
+    </owl:ObjectProperty>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/#English_Question -->
+
+    <owl:ObjectProperty rdf:about="&Questiongeneration;English_Question">
+        <rdfs:domain rdf:resource="&Questiongeneration;Data_Analysis"/>
+        <rdfs:range rdf:resource="&Questiongeneration;Exam_Question"/>
+    </owl:ObjectProperty>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/#Ionic_Question -->
+
+    <owl:ObjectProperty rdf:about="&Questiongeneration;Ionic_Question">
+        <rdfs:range rdf:resource="&Questiongeneration;Exam_Question"/>
+        <rdfs:domain rdf:resource="&Questiongeneration;Mobile_Development"/>
+    </owl:ObjectProperty>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/#JavaScript_Question -->
+
+    <owl:ObjectProperty rdf:about="&Questiongeneration;JavaScript_Question">
+        <rdfs:range rdf:resource="&Questiongeneration;Exam_Question"/>
+        <rdfs:domain rdf:resource="&Questiongeneration;PHP_Development"/>
+    </owl:ObjectProperty>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/#Java_Question -->
+
+    <owl:ObjectProperty rdf:about="&Questiongeneration;Java_Question">
+        <rdfs:range rdf:resource="&Questiongeneration;Exam_Question"/>
+        <rdfs:domain rdf:resource="&Questiongeneration;PHP_Development"/>
+    </owl:ObjectProperty>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/#PHP_Question -->
+
+    <owl:ObjectProperty rdf:about="&Questiongeneration;PHP_Question">
+        <rdfs:range rdf:resource="&Questiongeneration;Exam_Question"/>
+        <rdfs:domain rdf:resource="&Questiongeneration;PHP_Development"/>
+    </owl:ObjectProperty>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/#QA_Question -->
+
+    <owl:ObjectProperty rdf:about="&Questiongeneration;QA_Question">
+        <rdfs:range rdf:resource="&Questiongeneration;Exam_Question"/>
+        <rdfs:domain rdf:resource="&Questiongeneration;Quality_Assurance"/>
+    </owl:ObjectProperty>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/#SE_Question -->
+
+    <owl:ObjectProperty rdf:about="&Questiongeneration;SE_Question">
+        <rdfs:range rdf:resource="&Questiongeneration;Exam_Question"/>
+        <rdfs:domain rdf:resource="&Questiongeneration;Quality_Assurance"/>
+    </owl:ObjectProperty>
+
+
+
+    <!--
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/#Answer_1 -->
+
+    <owl:DatatypeProperty rdf:about="&Questiongeneration;Answer_1">
+        <rdfs:range rdf:resource="&xsd;string"/>
+        <rdfs:domain rdf:resource="&Questiongeneration;Exam_Question"/>
+    </owl:DatatypeProperty>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/#Answer_2 -->
+
+    <owl:DatatypeProperty rdf:about="&Questiongeneration;Answer_2">
+        <rdfs:range rdf:resource="&xsd;string"/>
+        <rdfs:domain rdf:resource="&Questiongeneration;Exam_Question"/>
+    </owl:DatatypeProperty>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/#Answer_3 -->
+
+    <owl:DatatypeProperty rdf:about="&Questiongeneration;Answer_3">
+        <rdfs:range rdf:resource="&xsd;string"/>
+        <rdfs:domain rdf:resource="&Questiongeneration;Exam_Question"/>
+    </owl:DatatypeProperty>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/#Answer_4 -->
+
+    <owl:DatatypeProperty rdf:about="&Questiongeneration;Answer_4">
+        <rdfs:range rdf:resource="&xsd;string"/>
+        <rdfs:domain rdf:resource="&Questiongeneration;Exam_Question"/>
+    </owl:DatatypeProperty>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/#Correct_Answer -->
+
+    <owl:DatatypeProperty rdf:about="&Questiongeneration;Correct_Answer">
+        <rdfs:range rdf:resource="&xsd;string"/>
+        <rdfs:domain rdf:resource="&Questiongeneration;Exam_Question"/>
+    </owl:DatatypeProperty>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/#Language -->
+
+    <owl:DatatypeProperty rdf:about="&Questiongeneration;Language">
+        <rdfs:range rdf:resource="&xsd;string"/>
+        <rdfs:domain rdf:resource="&Questiongeneration;Exam_Question"/>
+    </owl:DatatypeProperty>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/#Level -->
+
+    <owl:DatatypeProperty rdf:about="&Questiongeneration;Level">
+        <rdfs:range rdf:resource="&xsd;string"/>
+        <rdfs:domain rdf:resource="&Questiongeneration;Exam_Question"/>
+    </owl:DatatypeProperty>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/#Question -->
+
+    <owl:DatatypeProperty rdf:about="&Questiongeneration;Question">
+        <rdfs:range rdf:resource="&xsd;string"/>
+        <rdfs:domain rdf:resource="&Questiongeneration;Exam_Question"/>
+    </owl:DatatypeProperty>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/#Question_ID -->
+
+    <owl:DatatypeProperty rdf:about="&Questiongeneration;Question_ID">
+        <rdfs:range rdf:resource="&xsd;string"/>
+        <rdfs:domain rdf:resource="&Questiongeneration;Exam_Question"/>
+    </owl:DatatypeProperty>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/#Weight -->
+
+    <owl:DatatypeProperty rdf:about="&Questiongeneration;Weight">
+        <rdfs:range rdf:resource="&xsd;float"/>
+        <rdfs:domain rdf:resource="&Questiongeneration;Exam_Question"/>
+    </owl:DatatypeProperty>
+
+
+
+    <!--
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/#Anroid_Question -->
+
+    <owl:Class rdf:about="&Questiongeneration;Anroid_Question">
+        <rdfs:subClassOf rdf:resource="&Questiongeneration;Mobile_Development"/>
+    </owl:Class>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/#DBMS_Question -->
+
+    <owl:Class rdf:about="&Questiongeneration;DBMS_Question">
+        <rdfs:subClassOf rdf:resource="&Questiongeneration;Data_Analysis"/>
+    </owl:Class>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/#Data_Analysis -->
+
+    <owl:Class rdf:about="&Questiongeneration;Data_Analysis">
+        <rdfs:subClassOf rdf:resource="&Questiongeneration;Exam_Question"/>
+    </owl:Class>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/#English_Question -->
+
+    <owl:Class rdf:about="&Questiongeneration;English_Question">
+        <rdfs:subClassOf rdf:resource="&Questiongeneration;Data_Analysis"/>
+    </owl:Class>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/#Exam_Question -->
+
+    <owl:Class rdf:about="&Questiongeneration;Exam_Question"/>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/#Ionic_Question -->
+
+    <owl:Class rdf:about="&Questiongeneration;Ionic_Question">
+        <rdfs:subClassOf rdf:resource="&Questiongeneration;Mobile_Development"/>
+    </owl:Class>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/#JavaScript_Question -->
+
+    <owl:Class rdf:about="&Questiongeneration;JavaScript_Question">
+        <rdfs:subClassOf rdf:resource="&Questiongeneration;PHP_Development"/>
+    </owl:Class>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/#Java_Question -->
+
+    <owl:Class rdf:about="&Questiongeneration;Java_Question">
+        <rdfs:subClassOf rdf:resource="&Questiongeneration;PHP_Development"/>
+    </owl:Class>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/#Mobile_Development -->
+
+    <owl:Class rdf:about="&Questiongeneration;Mobile_Development">
+        <rdfs:subClassOf rdf:resource="&Questiongeneration;Exam_Question"/>
+    </owl:Class>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/#PHP_Development -->
+
+    <owl:Class rdf:about="&Questiongeneration;PHP_Development">
+        <rdfs:subClassOf rdf:resource="&Questiongeneration;Exam_Question"/>
+    </owl:Class>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/#PHP_Question -->
+
+    <owl:Class rdf:about="&Questiongeneration;PHP_Question">
+        <rdfs:subClassOf rdf:resource="&Questiongeneration;PHP_Development"/>
+    </owl:Class>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/#QA_Question -->
+
+    <owl:Class rdf:about="&Questiongeneration;QA_Question">
+        <rdfs:subClassOf rdf:resource="&Questiongeneration;Quality_Assurance"/>
+    </owl:Class>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/#Quality_Assurance -->
+
+    <owl:Class rdf:about="&Questiongeneration;Quality_Assurance">
+        <rdfs:subClassOf rdf:resource="&Questiongeneration;Exam_Question"/>
+    </owl:Class>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/#SE_Question -->
+
+    <owl:Class rdf:about="&Questiongeneration;SE_Question">
+        <rdfs:subClassOf rdf:resource="&Questiongeneration;Quality_Assurance"/>
+    </owl:Class>
+
+
+
+    <!--
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/AQ1 -->
+
+    <owl:NamedIndividual rdf:about="localhost:8080/Questiongeneration.owl/AQ1">
+        <rdf:type rdf:resource="&Questiongeneration;Anroid_Question"/>
+        <Questiongeneration:Answer_3>Windows form Applicaton</Questiongeneration:Answer_3>
+        <Questiongeneration:Question>Anroid use to build ?</Questiongeneration:Question>
+        <Questiongeneration:Question_ID>A001</Questiongeneration:Question_ID>
+        <Questiongeneration:Answer_2>Web base Application</Questiongeneration:Answer_2>
+        <Questiongeneration:Language>Anroid</Questiongeneration:Language>
+        <Questiongeneration:Correct_Answer>Mobile application</Questiongeneration:Correct_Answer>
+        <Questiongeneration:Answer_1>Mobile application</Questiongeneration:Answer_1>
+        <Questiongeneration:Weight>1.0</Questiongeneration:Weight>
+        <Questiongeneration:Answer_4>All are Correct</Questiongeneration:Answer_4>
+        <Questiongeneration:Level>High</Questiongeneration:Level>
+    </owl:NamedIndividual>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/AQ2 -->
+
+    <owl:NamedIndividual rdf:about="localhost:8080/Questiongeneration.owl/AQ2">
+        <rdf:type rdf:resource="&Questiongeneration;Anroid_Question"/>
+        <Questiongeneration:Answer_3>WAMP</Questiongeneration:Answer_3>
+        <Questiongeneration:Answer_2>Apachi codova</Questiongeneration:Answer_2>
+        <Questiongeneration:Weight>1.0</Questiongeneration:Weight>
+        <Questiongeneration:Level>High</Questiongeneration:Level>
+        <Questiongeneration:Correct_Answer>None of the above</Questiongeneration:Correct_Answer>
+        <Questiongeneration:Answer_1>Tomcat</Questiongeneration:Answer_1>
+        <Questiongeneration:Answer_4>Non of above</Questiongeneration:Answer_4>
+        <Questiongeneration:Language>Anroid</Questiongeneration:Language>
+        <Questiongeneration:Question_ID>A002</Questiongeneration:Question_ID>
+        <Questiongeneration:Question>What is the server use to build Anroid application?</Questiongeneration:Question>
+    </owl:NamedIndividual>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/AQ3 -->
+
+    <owl:NamedIndividual rdf:about="localhost:8080/Questiongeneration.owl/AQ3">
+        <rdf:type rdf:resource="&Questiongeneration;Anroid_Question"/>
+        <Questiongeneration:Answer_1>a</Questiongeneration:Answer_1>
+        <Questiongeneration:Correct_Answer>d</Questiongeneration:Correct_Answer>
+        <Questiongeneration:Answer_3>c</Questiongeneration:Answer_3>
+        <Questiongeneration:Level>High</Questiongeneration:Level>
+        <Questiongeneration:Weight>1.0</Questiongeneration:Weight>
+        <Questiongeneration:Answer_2>b</Questiongeneration:Answer_2>
+        <Questiongeneration:Question>xxx</Questiongeneration:Question>
+        <Questiongeneration:Answer_4>d</Questiongeneration:Answer_4>
+        <Questiongeneration:Question_ID>A003</Questiongeneration:Question_ID>
+        <Questiongeneration:Language>Anroid</Questiongeneration:Language>
+    </owl:NamedIndividual>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/AQ4 -->
+
+    <owl:NamedIndividual rdf:about="localhost:8080/Questiongeneration.owl/AQ4">
+        <rdf:type rdf:resource="&Questiongeneration;Anroid_Question"/>
+        <Questiongeneration:Weight rdf:datatype="&xsd;float">0.0</Questiongeneration:Weight>
+        <Questiongeneration:Correct_Answer>a</Questiongeneration:Correct_Answer>
+        <Questiongeneration:Question_ID>A004</Questiongeneration:Question_ID>
+        <Questiongeneration:Answer_4>d</Questiongeneration:Answer_4>
+        <Questiongeneration:Question_ID>A005</Questiongeneration:Question_ID>
+        <Questiongeneration:Answer_2>b</Questiongeneration:Answer_2>
+        <Questiongeneration:Answer_3>c</Questiongeneration:Answer_3>
+        <Questiongeneration:Question>ghfjf</Questiongeneration:Question>
+        <Questiongeneration:Level>Low</Questiongeneration:Level>
+        <Questiongeneration:Answer_1>a</Questiongeneration:Answer_1>
+    </owl:NamedIndividual>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/AQ5 -->
+
+    <owl:NamedIndividual rdf:about="localhost:8080/Questiongeneration.owl/AQ5">
+        <rdf:type rdf:resource="&Questiongeneration;Anroid_Question"/>
+        <Questiongeneration:Weight rdf:datatype="&xsd;float">1.0</Questiongeneration:Weight>
+        <Questiongeneration:Answer_1>a</Questiongeneration:Answer_1>
+        <Questiongeneration:Language>Anroid</Questiongeneration:Language>
+        <Questiongeneration:Correct_Answer>c</Questiongeneration:Correct_Answer>
+        <Questiongeneration:Answer_3>c</Questiongeneration:Answer_3>
+        <Questiongeneration:Question>gjhvjgk</Questiongeneration:Question>
+        <Questiongeneration:Level>High</Questiongeneration:Level>
+        <Questiongeneration:Answer_4>d</Questiongeneration:Answer_4>
+        <Questiongeneration:Answer_2>b</Questiongeneration:Answer_2>
+        <Questiongeneration:Question_ID>A005</Questiongeneration:Question_ID>
+    </owl:NamedIndividual>
+
+     <!-- localhost:8080/Questiongeneration.owl/IQ3 -->
+
+        <owl:NamedIndividual rdf:about="localhost:8080/Questiongeneration.owl/IQ4">
+            <rdf:type rdf:resource="&Questiongeneration;Anroid_Question"/>
+            <Questiongeneration:Weight rdf:datatype="&xsd;float">1.0</Questiongeneration:Weight>
+            <Questiongeneration:Answer_1>a</Questiongeneration:Answer_1>
+            <Questiongeneration:Language>Ionic</Questiongeneration:Language>
+            <Questiongeneration:Correct_Answer>c</Questiongeneration:Correct_Answer>
+            <Questiongeneration:Answer_3>c</Questiongeneration:Answer_3>
+            <Questiongeneration:Question>gjhvjgk</Questiongeneration:Question>
+            <Questiongeneration:Level>High</Questiongeneration:Level>
+            <Questiongeneration:Answer_4>d</Questiongeneration:Answer_4>
+            <Questiongeneration:Answer_2>b</Questiongeneration:Answer_2>
+            <Questiongeneration:Question_ID>A005</Questiongeneration:Question_ID>
+        </owl:NamedIndividual>
+
+
+         <!-- localhost:8080/Questiongeneration.owl/AQ5 -->
+
+            <owl:NamedIndividual rdf:about="localhost:8080/Questiongeneration.owl/IQ3">
+                <rdf:type rdf:resource="&Questiongeneration;Anroid_Question"/>
+                <Questiongeneration:Weight rdf:datatype="&xsd;float">1.0</Questiongeneration:Weight>
+                <Questiongeneration:Answer_1>a</Questiongeneration:Answer_1>
+                <Questiongeneration:Language>Ionic</Questiongeneration:Language>
+                <Questiongeneration:Correct_Answer>c</Questiongeneration:Correct_Answer>
+                <Questiongeneration:Answer_3>c</Questiongeneration:Answer_3>
+                <Questiongeneration:Question>gjhvjgk</Questiongeneration:Question>
+                <Questiongeneration:Level>High</Questiongeneration:Level>
+                <Questiongeneration:Answer_4>d</Questiongeneration:Answer_4>
+                <Questiongeneration:Answer_2>b</Questiongeneration:Answer_2>
+                <Questiongeneration:Question_ID>A005</Questiongeneration:Question_ID>
+            </owl:NamedIndividual>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/IQ1 -->
+
+    <owl:NamedIndividual rdf:about="localhost:8080/Questiongeneration.owl/IQ1">
+        <rdf:type rdf:resource="&Questiongeneration;Ionic_Question"/>
+        <Questiongeneration:Weight rdf:datatype="&xsd;float">1.0</Questiongeneration:Weight>
+        <Questiongeneration:Answer_3>c</Questiongeneration:Answer_3>
+        <Questiongeneration:Correct_Answer>c</Questiongeneration:Correct_Answer>
+        <Questiongeneration:Question>fjfjkgk</Questiongeneration:Question>
+        <Questiongeneration:Answer_1>a</Questiongeneration:Answer_1>
+        <Questiongeneration:Question_ID>I001</Questiongeneration:Question_ID>
+        <Questiongeneration:Language>Ionic</Questiongeneration:Language>
+        <Questiongeneration:Level>High</Questiongeneration:Level>
+        <Questiongeneration:Answer_4>d</Questiongeneration:Answer_4>
+        <Questiongeneration:Answer_2>b</Questiongeneration:Answer_2>
+    </owl:NamedIndividual>
+
+
+
+    <!-- localhost:8080/Questiongeneration.owl/IQ2 -->
+
+    <owl:NamedIndividual rdf:about="localhost:8080/Questiongeneration.owl/IQ2">
+        <rdf:type rdf:resource="&Questiongeneration;Ionic_Question"/>
+        <Questiongeneration:Question>scscsc</Questiongeneration:Question>
+        <Questiongeneration:Weight>1.0</Questiongeneration:Weight>
+        <Questiongeneration:Answer_3>c</Questiongeneration:Answer_3>
+        <Questiongeneration:Answer_2>b</Questiongeneration:Answer_2>
+        <Questiongeneration:Weight>1</Questiongeneration:Weight>
+        <Questiongeneration:Question_ID>I002</Questiongeneration:Question_ID>
+        <Questiongeneration:Level>High</Questiongeneration:Level>
+        <Questiongeneration:Answer_1>a</Questiongeneration:Answer_1>
+        <Questiongeneration:Correct_Answer>d</Questiongeneration:Correct_Answer>
+        <Questiongeneration:Language>Ionic</Questiongeneration:Language>
+
+    </owl:NamedIndividual>
+
+
+
+    <!--
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="&owl;AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="&Questiongeneration;Anroid_Question"/>
+            <rdf:Description rdf:about="&Questiongeneration;DBMS_Question"/>
+            <rdf:Description rdf:about="&Questiongeneration;English_Question"/>
+            <rdf:Description rdf:about="&Questiongeneration;Ionic_Question"/>
+            <rdf:Description rdf:about="&Questiongeneration;JavaScript_Question"/>
+            <rdf:Description rdf:about="&Questiongeneration;Java_Question"/>
+            <rdf:Description rdf:about="&Questiongeneration;PHP_Question"/>
+            <rdf:Description rdf:about="&Questiongeneration;QA_Question"/>
+            <rdf:Description rdf:about="&Questiongeneration;SE_Question"/>
+        </owl:members>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 3.4.2) http://owlapi.sourceforge.net -->
+
